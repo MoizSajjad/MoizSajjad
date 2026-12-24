@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Muhammad Moiz Sajjad, AI engineer">
+<style>
+text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Inter,Helvetica,Arial,sans-serif}
+.name{font-size:52px;font-weight:600;fill:#16181c;letter-spacing:-1px}
+.pre{font-size:26px;fill:#4d4a44}
+.rot{font-size:26px;font-weight:600;fill:#94661c;opacity:0;animation:rot 12.8s infinite}
+@keyframes rot{0%{opacity:0;transform:translateY(10px)}3%,22%{opacity:1;transform:none}25%,100%{opacity:0;transform:translateY(-10px)}}
+.meta{font-size:18px;fill:#4d4a44}
+.pill{fill:#ffffff;stroke:#e2d8c4}
+.ring{fill:none;stroke:#19c37d;stroke-width:2;transform-origin:72px 54px;animation:ring 2.4s ease-out infinite}
+@keyframes ring{0%{transform:scale(.6);opacity:1}100%{transform:scale(2.2);opacity:0}}
+.lab{font-size:17px;font-weight:600;fill:#16181c}
+.sub{font-size:14px;fill:#6b665c}
+.box{fill:#ffffff;stroke:#cbbd9f;stroke-width:1.2}
+.glow{animation:glow 3.2s ease-in-out infinite}
+@keyframes glow{0%,100%{stroke:#cbbd9f}30%{stroke:#94661c}}
+.wire{fill:none;stroke:#cbbd9f;stroke-width:2;stroke-dasharray:4 6;animation:flow 1.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-20}}
+.grid{animation:drift 30s linear infinite}
+@keyframes drift{to{transform:translate(-40px,-40px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.rot:first-of-type{opacity:1}}
+</style>
+<defs>
+<clipPath id="clip"><rect width="1200" height="340" rx="24"/></clipPath>
+<pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#e2d8c4"/></pattern>
+<linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#f6f1e7"/><stop offset=".45" stop-color="#f6f1e7" stop-opacity=".85"/><stop offset="1" stop-color="#f6f1e7" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="340" fill="#f6f1e7"/>
+<rect class="grid" x="0" y="0" width="1280" height="420" fill="url(#dots)"/>
+<rect width="760" height="340" fill="url(#fade)"/>
+<rect class="pill" x="56" y="34" width="344" height="38" rx="19"/>
+<circle cx="72" cy="54" r="4.5" fill="#19c37d"/><circle class="ring" cx="72" cy="54" r="4.5"/>
+<text x="88" y="59.5" class="meta" style="fill:#16181c">Open to remote and on-site roles</text>
+<text x="54" y="146" class="name">Muhammad Moiz Sajjad</text>
+<text x="56" y="200" class="pre">I build</text>
+<g transform="translate(160 200)"><text class="rot" x="0" y="0" style="animation-delay:0.0s">AI support agents with human handoff</text><text class="rot" x="0" y="0" style="animation-delay:3.2s">document automation used in production</text><text class="rot" x="0" y="0" style="animation-delay:6.4s">RAG and multi-agent systems</text><text class="rot" x="0" y="0" style="animation-delay:9.600000000000001s">machine learning in production</text></g>
+<text x="56" y="292" class="meta">AI engineer at Aridian Technologies · Rawalpindi, Pakistan</text>
+<path id="w0" class="wire" d="M755 107 C755 172.0 878 172.0 878 237"/><path id="w1" class="wire" d="M878 237 C878 172.0 1001 172.0 1001 107"/><path id="w2" class="wire" d="M1001 107 C1001 172.0 1123 172.0 1123 237"/><circle r="5.5" fill="#94661c"><animateMotion dur="2.4s" begin="0.0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keyPoints="0;1" keySplines=".45 0 .55 1"><mpath href="#w0"/></animateMotion></circle><circle r="5.5" fill="#16181c"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keyPoints="0;1" keySplines=".45 0 .55 1"><mpath href="#w0"/></animateMotion></circle><circle r="5.5" fill="#94661c"><animateMotion dur="2.4s" begin="0.8s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keyPoints="0;1" keySplines=".45 0 .55 1"><mpath href="#w1"/></animateMotion></circle><circle r="5.5" fill="#16181c"><animateMotion dur="2.4s" begin="2.0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keyPoints="0;1" keySplines=".45 0 .55 1"><mpath href="#w1"/></animateMotion></circle><circle r="5.5" fill="#94661c"><animateMotion dur="2.4s" begin="1.6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keyPoints="0;1" keySplines=".45 0 .55 1"><mpath href="#w2"/></animateMotion></circle><circle r="5.5" fill="#16181c"><animateMotion dur="2.4s" begin="2.8s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keyPoints="0;1" keySplines=".45 0 .55 1"><mpath href="#w2"/></animateMotion></circle><g transform="translate(690 76)"><rect class="box glow" style="animation-delay:0.0s" width="130" height="62" rx="12"/><text x="14" y="27" class="lab">Request</text><text x="14" y="47" class="sub">chat · form · call</text></g><g transform="translate(813 206)"><rect class="box glow" style="animation-delay:0.8s" width="130" height="62" rx="12"/><text x="14" y="27" class="lab">Agent</text><text x="14" y="47" class="sub">LLM · tools</text></g><g transform="translate(936 76)"><rect class="box glow" style="animation-delay:1.6s" width="130" height="62" rx="12"/><text x="14" y="27" class="lab">Retrieval</text><text x="14" y="47" class="sub">RAG · vectors</text></g><g transform="translate(1058 206)"><rect class="box glow" style="animation-delay:2.4000000000000004s" width="130" height="62" rx="12"/><text x="14" y="27" class="lab">Production</text><text x="14" y="47" class="sub">client systems</text></g>
+</g>
+</svg>
